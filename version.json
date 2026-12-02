@@ -1,0 +1,7 @@
+{
+  "versionCode": 35,
+  "versionName": "2.1",
+  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS-Eloquence/main/apk/Nina-TTS-Eloquence-2.1.apk",
+  "sha256": "a320a64f331e116df5e63ba760d07e963a4d61f0ad76d38864b00cbdf612d445",
+  "novedades": "Nina TTS Eloquence 2.1: las 12 voces Vocalizer y las voces Eloquence (espana y Latinoamerica) en un solo motor. Las voces Eloquence vienen dentro de la aplicacion; las Vocalizer se descargan de nuestro GitHub. Ajustes de Eloquence en una seccion propia dentro de los ajustes. Es una aplicacion aparte: no reemplaza a Nina TTS ni a Nina Eloquence."
+}
