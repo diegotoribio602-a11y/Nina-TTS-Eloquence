@@ -1,7 +1,5 @@
 {
-  "versionCode": 36,
-  "versionName": "2.1.1",
-  "apk": "https://raw.githubusercontent.com/diegotoribio602-a11y/Nina-TTS-Eloquence/main/apk/Nina-TTS-Eloquence-2.1.1.apk",
-  "sha256": "e61f088aa66d0da6b0457390bbb3a6cecc56051ee3211f7463397e3eef600491",
-  "novedades": "Nina TTS Eloquence 2.1.1: arreglo del cambio de voz. Ahora cambiar de voz en los ajustes si cambia la voz: de Vocalizer a Eloquence y de Eloquence a Vocalizer. Las 12 voces Vocalizer y las voces Eloquence (espana y Latinoamerica) en un solo motor."
+  "versionCode": 0,
+  "versionName": "0",
+  "novedades": "Nina TTS Eloquence (la fusión de Vocalizer y Eloquence) fue descartada: el cambio de voz no funcionaba. Usen los motores por separado: Nina TTS (Vocalizer) y Nina Eloquence."
 }
